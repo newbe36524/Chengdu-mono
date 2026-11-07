@@ -8,3 +8,9 @@ repositories:
     icon: code
     optional: false
     tags: []
+  - path: repos/chengdu-menu-assets
+    url: https://github.com/newbe36524/chengdu-menu-assets.git
+    displayName: Chengdu Menu Assets
+    icon: code
+    optional: false
+    tags: []
