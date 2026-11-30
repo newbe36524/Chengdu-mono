@@ -1,0 +1,14 @@
+{
+  "style": "Flat vector app icon for a software repository, square 1:1, full-bleed: the artwork fills the whole canvas edge to edge, with no rounded corners, no border, no frame, no drop shadow and no device mockup. One bold, simple glyph centred and filling about 60 percent of the canvas, built from thick clean geometric shapes that stay readable at 24 pixels. Background: a smooth deep indigo to near-black gradient (#1a1740 to #0a0a1c) with a soft subtle glow behind the glyph. The glyph uses exactly two tones, the stated accent colour and off-white (#f4f1ea). Same visual language for every icon in the set: minimal, modern, friendly, slightly rounded corners on the shapes. The image contains only the glyph on the background: no text, no letters, no numbers, no watermark, no captions.",
+  "size": 64,
+  "items": {
+    "chengdu": {
+      "subject": "a steaming bowl of noodles with chili and chopsticks, a restaurant website",
+      "accent": "#f87171"
+    },
+    "chengdu-menu-assets": {
+      "subject": "a menu card with a small camera and a fork, restaurant menu photo assets",
+      "accent": "#fb923c"
+    }
+  }
+}

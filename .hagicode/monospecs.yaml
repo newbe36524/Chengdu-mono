@@ -5,12 +5,12 @@ repositories:
   - path: repos/chengdu
     url: https://github.com/newbe36524/chengdu.git
     displayName: Chengdu
-    icon: code
+    icon: ".hagicode/icons/chengdu.avif"
     optional: false
     tags: []
   - path: repos/chengdu-menu-assets
     url: https://github.com/newbe36524/chengdu-menu-assets.git
     displayName: Chengdu Menu Assets
-    icon: code
+    icon: ".hagicode/icons/chengdu-menu-assets.avif"
     optional: false
     tags: []
