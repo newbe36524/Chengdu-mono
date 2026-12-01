@@ -3,13 +3,13 @@ repo_dir: repos
 commit_when_archive: true
 repositories:
   - path: repos/chengdu
-    url: https://github.com/newbe36524/chengdu.git
+    url: http://192.168.50.148:30500/newbe36524/chengdu.git
     displayName: Chengdu
     icon: ".hagicode/icons/chengdu.avif"
     optional: false
     tags: []
   - path: repos/chengdu-menu-assets
-    url: https://github.com/newbe36524/chengdu-menu-assets.git
+    url: http://192.168.50.148:30500/newbe36524/chengdu-menu-assets.git
     displayName: Chengdu Menu Assets
     icon: ".hagicode/icons/chengdu-menu-assets.avif"
     optional: false
