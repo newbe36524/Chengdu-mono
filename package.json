@@ -1,0 +1,15 @@
+{
+  "name": "Chengdu-mono",
+  "version": "1.0.0",
+  "description": "Management repository for the Chengdu Mono projects",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clone:repos": "node scripts/clone-repos.mjs",
+    "test:clone-repos": "node --test scripts/clone-repos.test.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.3.2"
+  }
+}
