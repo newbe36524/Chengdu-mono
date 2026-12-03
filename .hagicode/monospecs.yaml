@@ -8,9 +8,13 @@ repositories:
     icon: ".hagicode/icons/chengdu.avif"
     optional: false
     tags: []
+    metadata:
+      workflow: local-hub-source
   - path: repos/chengdu-menu-assets
     url: https://github.com/newbe36524/chengdu-menu-assets.git
     displayName: Chengdu Menu Assets
     icon: ".hagicode/icons/chengdu-menu-assets.avif"
     optional: false
     tags: []
+    metadata:
+      workflow: local-hub-source
