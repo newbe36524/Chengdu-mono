@@ -17,6 +17,7 @@ Listed in `.hagicode/monospecs.yaml`:
 
 - `repos/chengdu`: Chengdu restaurant website, Astro static site. Workflow label `local-hub-source`.
 - `repos/chengdu-menu-assets`: private menu assets (dish photos, print templates, renders). Workflow label `local-hub-source`. Keep private.
+- `repos/chengdu-operations`: private operations repo (production, business and operations, TikTok, Facebook, etc.). Workflow label `local-hub-source`. Keep private.
 
 The `metadata.workflow` label is recorded in the yaml. This repo does not define what the label means, so check the child repo's own docs before changing a workflow.
 
@@ -43,3 +44,4 @@ Before UI work in `repos/chengdu`, read its `AGENTS.md`, `PRODUCT.md` and `DESIG
 - Edit files inside a child repo in that repo, and follow that repo's own workflow and rules.
 - Do not commit or push `repos/` contents from the root. The root ignores them.
 - Keep `chengdu-menu-assets` private. Its README says the photos are the restaurant's source imagery.
+- Keep `chengdu-operations` private as well.

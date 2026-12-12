@@ -8,6 +8,7 @@ Management repository for the Chengdu projects. It holds no application code of 
 | --- | --- |
 | `repos/chengdu` | Chengdu restaurant website, a statically generated Astro site. |
 | `repos/chengdu-menu-assets` | Private working repo for the restaurant menu: dish photos, print templates and renders. |
+| `repos/chengdu-operations` | Private operations repo for production, business and operations (TikTok, Facebook, etc.). |
 
 ## Getting started
 
