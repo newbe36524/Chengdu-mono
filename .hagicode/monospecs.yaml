@@ -18,3 +18,19 @@ repositories:
     tags: []
     metadata:
       workflow: local-hub-source
+  - path: repos/chengdu-operations
+    url: https://github.com/newbe36524/chengdu-operations.git
+    displayName: Chengdu Operations
+    icon: "lucide:megaphone"
+    optional: false
+    tags: []
+    metadata:
+      workflow: "local-hub-source"
+      github:
+        public: false
+        visibility: "private"
+        description: "Private operations repo for production, business and operations (TikTok, Facebook, etc.)"
+        homepage: ""
+        topics: []
+    ui:
+      collapseToMore: false
