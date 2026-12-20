@@ -1,0 +1,20 @@
+schemaVersion: "1.0"
+kind: trigger
+id: trg-8d47164a
+name: 社交账号数据采集
+projectId: 2bfa3740-7df9-4dfa-813a-c7d9cdd1bbab
+enabled: true
+wake:
+  type: daily
+  time: "06:00"
+  timeZone: America/Chicago
+  daysOfWeek: []
+gates: []
+decider:
+  mode: none
+fire:
+  maxPerFiring: 1
+  overlap: skip
+bindings:
+- hagiTaskId: ht-8d47164a
+  enabled: true

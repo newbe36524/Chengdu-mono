@@ -1,7 +1,7 @@
 schemaVersion: "2.0"
 type: hagitask
 name: 社交账号数据采集
-enabled: true
+enabled: false
 payload:
   title: 社交账号数据采集
   projectId: 2bfa3740-7df9-4dfa-813a-c7d9cdd1bbab
