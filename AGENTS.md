@@ -7,6 +7,10 @@ Guide for agents working in the Chengdu-mono root.
 - `.hagicode/monospecs.yaml`: the managed child repository list (path, URL, display name, icon, `metadata.workflow`). Committed.
 - `.hagicode/monospecs.local.yaml`: git-ignored local URL overrides read by the clone script. Do not commit it.
 - `.hagicode/icons/`: repository icons referenced from the yaml.
+- `.hagicode/project.yaml`: project settings for hagi. Declares the `hagicode-extend` Skill Kit with `workflow: local-hub-source`. Committed.
+- `.hagicode/plans/` and `.hagicode/cadence/`: scheduled-run definitions (plans, and the cadence triggers and hagitasks). Committed.
+- `.hagicode/prompts/`: prompts for scheduled runs. `social-metrics-collect.md` writes only `repos/chengdu-operations/metrics/daily.csv`.
+- `.gitea/workflows/sync-main.yml`: Gitea Actions workflow that pushes this repo's `main` to GitHub.
 - `repos/`: child repositories, cloned on demand and git-ignored by the root. Do not commit them through the root.
 - `scripts/clone-repos.mjs` and `scripts/clone-repos.test.mjs`: clone script and its tests.
 - `openspec/`: OpenSpec configuration (`schema: spec-driven`), `specs/` and `changes/` (with `archive/`).
@@ -45,3 +49,4 @@ Before UI work in `repos/chengdu`, read its `AGENTS.md`, `PRODUCT.md` and `DESIG
 - Do not commit or push `repos/` contents from the root. The root ignores them.
 - Keep `chengdu-menu-assets` private. Its README says the photos are the restaurant's source imagery.
 - Keep `chengdu-operations` private as well.
+- `.gitea/workflows/sync-main.yml` is fast-forward only (no `--force` or `--mirror`) and needs the `GH_SYNC_TOKEN` secret. Keep it that way.

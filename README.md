@@ -26,3 +26,7 @@ npm run test:clone-repos   # tests for scripts/clone-repos.mjs
 ```
 
 See [AGENTS.md](AGENTS.md) for the layout and workflow rules.
+
+## License
+
+MIT, as declared in `package.json`. The repository has no separate LICENSE file.
