@@ -13,7 +13,7 @@ Guide for agents working in the Chengdu-mono root.
 - `.gitea/workflows/sync-main.yml`: Gitea Actions workflow that pushes this repo's `main` to GitHub.
 - `repos/`: child repositories, cloned on demand and git-ignored by the root. Do not commit them through the root.
 - `scripts/clone-repos.mjs` and `scripts/clone-repos.test.mjs`: clone script and its tests.
-- `openspec/`: OpenSpec configuration (`schema: spec-driven`), `specs/` and `changes/` (with `archive/`).
+- `openspec/`: OpenSpec configuration (`schema: spec-driven`) and `changes/` (with `archive/`). No specs are kept: every change sets `skip_specs: true` and `specs/` stays empty.
 
 ## Child repositories
 
